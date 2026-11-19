@@ -7,6 +7,7 @@
 - Fun fact: I love cats 💭
 
 My neocities site! -> https://nxko.neocities.org
+My portfolio -> https://byjoelsamuel.github.io/portfolio-resume/
 
 ---
 
