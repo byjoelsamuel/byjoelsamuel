@@ -15,8 +15,7 @@ My portfolio -> https://byjoelsamuel.github.io/portfolio-resume/
 ### Personal Workout Tracker (In Development)
 
 * [workout-tracker](https://github.com/byjoelsamuel/workout-tracker) — Personalized workout tracker that logs and suggests workouts based on body type, goals and preference
-* [DriveSanity](https://github.com/byjoelsamuel/DriveSanity) - Custom Gauge UI for Android Auto; Displays RPM, Vehicle Speed, Fuel level, Coolant level, etc. Implement an Open-Source Live Map data, along with a G-Vector system that uses the phones Gyroscope. Needs a Bluetooth OBD2 Reader for accurate results! 
-### The Odin Project / Learning
+* [DriveSanity](https://github.com/byjoelsamuel/DriveSanity) - Custom Gauge UI for Android Auto; Displays detailed vehicle stats, OBD2 readings from a bluetooth scanning device, calculates 0-60 with a two-step timer and much more!
 
 * [TOP-etch-a-sketch](https://github.com/byjoelsamuel/TOP-etch-a-sketch) — Etch-a-sketch project, part of TOP
 * [Project-Rock-Paper-Scissors](https://github.com/byjoelsamuel/Project-Rock-Paper-Scissors) — Custom RPS project per TOP's requirements
