@@ -2,7 +2,8 @@
 > __Software Developer__
 ![](https://komarev.com/ghpvc/?username=byjoelsamuel&color=grey&style=flat)
 
-- Currently learning Harvard's CS50 Course + The Odin Project 🖥️
+- Currently learning Harvard's CS50 Course + Python Basics 🖥️
+- Completed: TheOdinProject ✅
 - Next: [React](https://motion.dev/docs/react) 🎯
 - Fun fact: I love cats 💭
 
